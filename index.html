@@ -1,0 +1,250 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Colonie Diocésaine de Vacances — Diocèse de Ouesso</title>
+<meta name="description" content="Inscription à la Colonie Diocésaine de Vacances 2026 du Diocèse de Ouesso, pour les enfants de 6 à 16 ans.">
+<link rel="icon" href="images/logo-diocese-ouesso.jpg" type="image/jpeg">
+<link rel="preconnect" href="https://fonts.cdnfonts.com">
+<link href="https://fonts.cdnfonts.com/css/eb-garamond" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<header>
+  <div class="brand">
+    <img src="images/logo-diocese-ouesso.jpg" alt="Logo du Diocèse de Ouesso">
+    <div class="brand-text">
+      <h1>Diocèse de Ouesso</h1>
+      <p>…Servir et Annoncer l'Évangile</p>
+    </div>
+  </div>
+  <nav>
+    <a href="#presentation">Présentation</a>
+    <a href="#infos">Infos pratiques</a>
+    <a href="#inscription">Inscription</a>
+    <a href="#liste">Liste des inscrits</a>
+  </nav>
+</header>
+
+<section class="hero">
+  <p class="verset">« Laissez venir à moi les petits enfants, ne les empêchez pas » — Marc 10, 14</p>
+  <h2>Colonie Diocésaine de Vacances 2026</h2>
+  <p class="sous-titre">Pour les enfants de 6 à 16 ans du Diocèse de Ouesso</p>
+  <div class="badges">
+    <div class="badge">👧🧒 <strong>6 – 16 ans</strong></div>
+    <div class="badge">💰 Participation : <strong>10 000 FCFA</strong></div>
+    <div class="badge">⏰ Délai : <strong>5 juillet 23h59</strong></div>
+  </div>
+  <a href="#inscription" class="cta-button">Inscrire mon enfant</a>
+</section>
+
+<div class="countdown-wrap">
+  <p class="label">⏳ Temps restant avant la clôture des inscriptions</p>
+  <div class="countdown" id="countdown">
+    <div class="unit"><span class="num" id="cd-jours">--</span><span class="txt">Jours</span></div>
+    <div class="unit"><span class="num" id="cd-heures">--</span><span class="txt">Heures</span></div>
+    <div class="unit"><span class="num" id="cd-minutes">--</span><span class="txt">Minutes</span></div>
+    <div class="unit"><span class="num" id="cd-secondes">--</span><span class="txt">Secondes</span></div>
+  </div>
+  <div class="closed-banner" id="closedBanner">🔒 Les inscriptions sont closes</div>
+</div>
+
+<section id="presentation">
+  <div class="section-title">
+    <h2>Une colonie pour grandir dans la joie et la foi</h2>
+    <p>Un temps fort pour les enfants de toutes les paroisses du diocèse</p>
+  </div>
+  <div class="presentation-grid">
+    <div class="texte">
+      <p>Chers parents, chers tuteurs,</p>
+      <p>Le Diocèse de Ouesso est heureux d'organiser sa <strong>Colonie Diocésaine de Vacances</strong>, un temps privilégié où les enfants de 6 à 16 ans se retrouveront pour vivre, ensemble, des journées riches en partage, en apprentissage et en joie fraternelle.</p>
+      <p>Animée par des éducateurs et accompagnateurs pastoraux expérimentés, cette colonie propose des activités spirituelles, ludiques, sportives et culturelles, dans un cadre sûr et bienveillant, afin que chaque enfant grandisse dans la foi, la confiance et l'amitié.</p>
+      <p>Nous invitons chaque famille du diocèse à inscrire ses enfants avant la date limite, afin de leur offrir des vacances inoubliables, placées sous le regard du Seigneur.</p>
+    </div>
+    <div class="image-bloc">
+      <img src="images/logo-diocese-ouesso.jpg" alt="Logo du Diocèse de Ouesso">
+      <h3 style="color:#fff;">Diocèse de Ouesso</h3>
+      <p style="color:#dfe6f0;">Sangha — République du Congo</p>
+      <p class="devise">« …Servir et Annoncer l'Évangile »</p>
+    </div>
+  </div>
+</section>
+
+<section id="infos">
+  <div class="section-title">
+    <h2>Informations pratiques</h2>
+    <p>Tout ce qu'il faut savoir avant d'inscrire votre enfant</p>
+  </div>
+  <div class="infos-pratiques">
+    <div class="info-card">
+      <span class="icon">👦👧</span>
+      <h3>Âge requis</h3>
+      <p class="valeur">6 à 16 ans</p>
+      <p>Enfants des familles du diocèse</p>
+    </div>
+    <div class="info-card">
+      <span class="icon">💰</span>
+      <h3>Droit de participation</h3>
+      <p class="valeur">10 000 FCFA</p>
+      <p>Par enfant inscrit</p>
+    </div>
+    <div class="info-card">
+      <span class="icon">📅</span>
+      <h3>Date limite</h3>
+      <p class="valeur">5 juillet 2026</p>
+      <p>Jusqu'à 23h59</p>
+    </div>
+    <div class="info-card">
+      <span class="icon">⛪</span>
+      <h3>Organisateur</h3>
+      <p class="valeur">Diocèse de Ouesso</p>
+      <p>Pastorale des jeunes et enfants</p>
+    </div>
+  </div>
+</section>
+
+<section id="inscription">
+  <div class="section-title">
+    <h2>Formulaire d'inscription</h2>
+    <p>Merci de remplir toutes les informations avec exactitude</p>
+  </div>
+
+  <div class="form-section">
+    <div class="success-msg" id="successMsg">
+      <h3>✅ Inscription enregistrée avec succès !</h3>
+      <p id="successDetail"></p>
+    </div>
+
+    <div class="form-disabled-msg" id="formDisabledMsg">
+      🔒 Inscriptions closes<br>
+      <span style="font-size:.95rem; font-weight:400;">La date limite du 5 juillet 23h59 est dépassée. Veuillez contacter votre paroisse pour plus d'informations.</span>
+    </div>
+
+    <form id="inscriptionForm" novalidate>
+      <div class="montant-recap">
+        <span class="label">Droit de participation à régler</span>
+        <span class="montant">10 000 FCFA</span>
+      </div>
+
+      <fieldset>
+        <legend>👶 Informations sur l'enfant</legend>
+        <div class="form-row">
+          <div class="form-group">
+            <label>Nom de l'enfant <span class="req">*</span></label>
+            <input type="text" id="enfantNom" required>
+            <span class="error-msg" id="err-enfantNom"></span>
+          </div>
+          <div class="form-group">
+            <label>Prénom de l'enfant <span class="req">*</span></label>
+            <input type="text" id="enfantPrenom" required>
+            <span class="error-msg" id="err-enfantPrenom"></span>
+          </div>
+        </div>
+        <div class="form-row">
+          <div class="form-group">
+            <label>Date de naissance <span class="req">*</span></label>
+            <input type="date" id="dateNaissance" required>
+            <span class="error-msg" id="err-dateNaissance"></span>
+          </div>
+          <div class="form-group">
+            <label>Âge (calculé automatiquement)</label>
+            <input type="text" id="ageCalcule" readonly placeholder="-- ans" style="background:#f1ece0;">
+            <span class="hint">L'enfant doit avoir entre 6 et 16 ans</span>
+          </div>
+        </div>
+      </fieldset>
+
+      <fieldset>
+        <legend>👨‍👩‍👧 Parent / Tuteur</legend>
+        <div class="form-row">
+          <div class="form-group">
+            <label>Nom complet du parent / tuteur <span class="req">*</span></label>
+            <input type="text" id="parentNom" required>
+            <span class="error-msg" id="err-parentNom"></span>
+          </div>
+          <div class="form-group">
+            <label>Téléphone <span class="req">*</span></label>
+            <input type="tel" id="parentTel" placeholder="06 xxx xx xx" required>
+            <span class="error-msg" id="err-parentTel"></span>
+          </div>
+        </div>
+        <div class="form-group full">
+          <label>Paroisse d'origine <span class="req">*</span></label>
+          <input type="text" id="paroisse" placeholder="Ex. : Paroisse Saint Pierre Claver de Ouesso" required>
+          <span class="error-msg" id="err-paroisse"></span>
+        </div>
+      </fieldset>
+
+      <fieldset>
+        <legend>⚕️ Informations médicales et urgence</legend>
+        <div class="form-group full">
+          <label>Allergies / informations médicales</label>
+          <textarea id="medical" placeholder="Allergies, traitements en cours, précautions particulières… (laisser vide si aucune)"></textarea>
+        </div>
+        <div class="form-row">
+          <div class="form-group">
+            <label>Nom du contact d'urgence <span class="req">*</span></label>
+            <input type="text" id="urgenceNom" required>
+            <span class="error-msg" id="err-urgenceNom"></span>
+          </div>
+          <div class="form-group">
+            <label>Téléphone d'urgence <span class="req">*</span></label>
+            <input type="tel" id="urgenceTel" placeholder="06 xxx xx xx" required>
+            <span class="error-msg" id="err-urgenceTel"></span>
+          </div>
+        </div>
+      </fieldset>
+
+      <button type="submit" class="submit-btn" id="submitBtn">Valider l'inscription</button>
+    </form>
+  </div>
+</section>
+
+<section id="liste" class="admin-section">
+  <div class="section-title">
+    <h2>Liste des inscrits</h2>
+    <p>Suivi des inscriptions enregistrées (session en cours)</p>
+  </div>
+
+  <div class="admin-toolbar">
+    <div class="compte">Total inscrits : <span id="totalInscrits">0</span></div>
+    <div style="display:flex; gap:10px;">
+      <button class="btn-secondary" id="exportCsvBtn">⬇ Exporter en CSV</button>
+      <button class="btn-secondary" id="printBtn">🖨 Imprimer la liste</button>
+    </div>
+  </div>
+
+  <div class="table-wrap">
+    <table id="inscritsTable">
+      <thead>
+        <tr>
+          <th>#</th>
+          <th>Enfant</th>
+          <th>Âge</th>
+          <th>Parent / Tuteur</th>
+          <th>Téléphone</th>
+          <th>Paroisse</th>
+          <th>Contact urgence</th>
+          <th>Date inscription</th>
+          <th>Statut paiement</th>
+          <th></th>
+        </tr>
+      </thead>
+      <tbody id="inscritsBody">
+        <tr class="empty-row"><td colspan="10">Aucune inscription enregistrée pour le moment.</td></tr>
+      </tbody>
+    </table>
+  </div>
+</section>
+
+<footer>
+  <p class="devise">« …Servir et Annoncer l'Évangile »</p>
+  <p>Diocèse de Ouesso — Sangha, République du Congo</p>
+  <p>Colonie Diocésaine de Vacances 2026 · Pour toute question, contactez votre paroisse</p>
+</footer>
+
+<script src="js/script.js"></script>
+</body>
+</html>
